@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+*.tmp
+*.swp
+session/
+**/session/
+*-workspace/
+benchmarks/raw/
+qa/raw/
+archive/

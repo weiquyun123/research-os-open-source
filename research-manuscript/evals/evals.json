@@ -1,0 +1,70 @@
+{
+  "skill_name": "research-manuscript",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我们前面已经聊了很多研究动机和适用边界，你要把这些讨论慢慢写进论文，而不是最后再说。顺手标清楚哪些段落来自 discussion。",
+      "expected_output": "The skill treats discussion as manuscript input, compiles it continuously into paper assets, and keeps discussion-to-text mapping visible.",
+      "files": [],
+      "expectations": [
+        "The response treats discussion as manuscript material",
+        "The response emphasizes continuous manuscript compilation",
+        "The response avoids deferring all writing to the end",
+        "The response includes explicit discussion-to-text mapping or equivalent source notes",
+        "The response produces section-level material rather than only process commentary"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "请根据已有文献和实验结果，直接给我一版可以审的论文初稿。不要假装补齐没跑过的结果，但如果条件足够，就按 reviewable draft 来组织。",
+      "expected_output": "The skill explicitly chooses reviewable draft when justified, aims for a reviewable manuscript package, and keeps core claims tied back to evidence or execution results without fabricating missing results.",
+      "files": [],
+      "expectations": [
+        "The response explicitly chooses a draft mode",
+        "The response aims at a reviewable draft rather than only an outline when the prompt justifies it",
+        "The response keeps claim-evidence or claim-result alignment in view",
+        "The response does not imply fabricated missing results",
+        "The response includes section-level manuscript material rather than only writing advice"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "如果有些地方还缺证据，你可以先写，但必须标出来，不要把猜测写成结论。顺便把这些 claim 的状态也分一下。",
+      "expected_output": "The skill preserves a distinction between supported claims and provisional text, weakens language where evidence is incomplete, and surfaces claim-status notes.",
+      "files": [],
+      "expectations": [
+        "The response distinguishes supported claims from provisional interpretation",
+        "The response weakens language where evidence is incomplete",
+        "The response preserves unresolved gaps for later revision",
+        "The response includes claim-status style labels such as supported, provisional, pending-evidence, or pending-execution",
+        "The response tells the reader what needs to be strengthened next"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "现在我只有前面讨论出来的动机、问题边界和一版 partial design，还没有完整实验结果。别假装 full draft，先把能写的部分编成论文资产，并明确哪些只能算 provisional draft。",
+      "expected_output": "The skill selects provisional draft, produces section-level manuscript material, and clearly separates what can be drafted now from what remains blocked by missing evidence or execution.",
+      "files": [],
+      "expectations": [
+        "The response explicitly chooses provisional draft",
+        "The response produces section-level material instead of only a to-do list",
+        "The response clearly separates draftable content from blocked content",
+        "The response routes blocked claims back to evidence or execution strengthening",
+        "The response avoids pretending the manuscript is already fully reviewable"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "我已经有一轮初步 execution result 了：样本很小，但已经有表格和几处错误案例。请直接告诉我哪些内容能写进 abstract/results，哪些只能保留为 provisional claim，哪些不能直接写成结论，必须回到 execution 补强。",
+      "expected_output": "The skill maps early execution outputs into section-aware manuscript assets, distinguishes writable versus provisional versus blocked claims, and routes unsupported content back to execution.",
+      "files": [],
+      "expectations": [
+        "The response explicitly chooses a draft mode",
+        "The response maps content into at least two manuscript sections such as abstract or results",
+        "The response explicitly distinguishes writable content, provisional claims, and blocked claims",
+        "The response routes unsupported claims back to execution or evidence work",
+        "The response produces manuscript-usable material rather than only warnings"
+      ]
+    }
+  ]
+}

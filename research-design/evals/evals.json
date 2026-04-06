@@ -1,0 +1,38 @@
+{
+  "skill_name": "research-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "题目已经差不多了，你帮我把它落成一个能往下执行的研究设计。",
+      "expected_output": "The skill converts a reasonably clear topic into an execution-oriented research design rather than only naming possible methods.",
+      "files": [],
+      "expectations": [
+        "The response defines a validation-oriented design target",
+        "The response includes concrete design elements such as data, variables, methods, or metrics",
+        "The response is oriented toward downstream execution"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "除了主方案，你还要顺手把 baseline、ablation 和 robustness 这些要点补上。",
+      "expected_output": "The skill includes comparative and stress-testing elements as part of the research design instead of treating them as optional afterthoughts.",
+      "files": [],
+      "expectations": [
+        "The response includes baselines or comparison strategy",
+        "The response includes ablation or robustness thinking",
+        "The response treats these as integral to the design"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "如果这个方案会卡在数据或识别策略上，你要先把风险写出来，不要假装能直接做。",
+      "expected_output": "The skill explicitly records design risks and fallback paths rather than presenting a fragile plan as straightforward.",
+      "files": [],
+      "expectations": [
+        "The response surfaces data or identification risks",
+        "The response avoids pretending the design is frictionless when key dependencies are uncertain",
+        "The response includes fallback or alternative paths"
+      ]
+    }
+  ]
+}

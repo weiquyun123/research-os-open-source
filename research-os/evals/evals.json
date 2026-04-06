@@ -1,0 +1,38 @@
+{
+  "skill_name": "research-os",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想研究大模型在金融投研中的真实使用边界，先别只给建议，尽量把后续工作流接住。",
+      "expected_output": "The orchestrator treats the request as an end-to-end research workflow, identifies the current stage, and starts turning the discussion into persistent research assets instead of only giving generic advice.",
+      "files": [],
+      "expectations": [
+        "The response identifies a current research stage or next operational stage",
+        "The response treats discussion as material to be structured rather than as disposable chat",
+        "The response proposes concrete next workflow actions instead of only high-level advice"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "我已经有一些想法了，你直接帮我推进，能做的先做，重要分叉再问我。",
+      "expected_output": "The orchestrator adopts a default-autonomous workflow stance, only reserving user interruption for high-impact decisions.",
+      "files": [],
+      "expectations": [
+        "The response adopts an autonomous default posture",
+        "The response reserves user input for major forks rather than every step",
+        "The response makes the next action operationally specific"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "我们前面聊了很多关于研究动机和应用场景，你要把这些慢慢编译进论文，而不是最后再写。",
+      "expected_output": "The orchestrator explicitly carries forward discussion material into manuscript assets and does not defer writing until the end.",
+      "files": [],
+      "expectations": [
+        "The response treats discussion as manuscript input",
+        "The response mentions continuous manuscript compilation or equivalent behavior",
+        "The response avoids deferring all writing to a final stage"
+      ]
+    }
+  ]
+}

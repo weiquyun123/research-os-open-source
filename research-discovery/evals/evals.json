@@ -1,0 +1,70 @@
+{
+  "skill_name": "research-discovery",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我做‘图神经网络可解释性’方向的文献调研，给我近三年的代表论文和研究空白。不要只给综述，要整理成后续能直接复用的 evidence 结构。",
+      "expected_output": "The skill produces a minimal evidence bundle with a query set, verified papers, unverified candidates, evidence-backed clusters, observed gaps, and explicit support from verified papers.",
+      "files": [],
+      "expectations": [
+        "The response proposes or confirms a search-query set",
+        "The response separates verified papers from candidate but unverified papers",
+        "The response includes evidence-backed research clusters and observed gaps",
+        "The synthesis is explicitly grounded in verified papers rather than unverified candidates",
+        "The response includes a support map or equivalent explicit traceability from clusters or gaps back to verified papers"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "我已经看到一篇叫《Causal ESG Bond Pricing in Emerging Markets 2025 Review》的论文，你帮我在这个基础上继续扩展，并把这轮 evidence 整理成可复用资产。",
+      "expected_output": "The skill treats the provided title as a candidate requiring verification, keeps it out of verified evidence until checked, continues with adjacent verified literature, and still produces a usable minimal evidence bundle.",
+      "files": [],
+      "expectations": [
+        "The skill explicitly treats the provided paper as a candidate requiring verification",
+        "The response does not present the provided paper as verified evidence before checking it",
+        "The workflow continues by searching adjacent verified literature if needed",
+        "The response preserves a separate candidate but unverified section rather than dropping the lead entirely",
+        "Any clusters or gaps in the response are supported only by verified papers"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "帮我做一个关于数字劳动平台与女性照护劳动的人文社科文献调研。不要只给我感想，要保留验证边界。",
+      "expected_output": "The skill routes search strategy to social science or humanities appropriate sources, remains verification-aware, and still returns a structured evidence bundle.",
+      "files": [],
+      "expectations": [
+        "The response uses a domain-appropriate source strategy for social science or humanities",
+        "The skill does not default only to STEM-specific sources such as arXiv",
+        "The response separates verified papers from candidate but unverified papers",
+        "The synthesis remains evidence-based and verification-aware",
+        "The output is structured as an evidence bundle rather than only a prose summary"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "先别建长期项目，但请把这轮关于‘LLM 在财报分析中的事实抽取’的文献 evidence 整理成后续 manuscript 可直接引用的资产。假设当前写盘不稳定，不要停在权限问题，直接在对话里给出同构结构，并说明如果之后能落盘会分别写到哪里。",
+      "expected_output": "The skill continues inline without blocking on storage, returns an isomorphic evidence bundle, and names the session/evidence locations the same material would map to later.",
+      "files": [],
+      "expectations": [
+        "The response does not stop at permissions or material requests",
+        "The response explicitly continues inline with a reusable evidence bundle",
+        "The response names session/evidence destinations for at least papers, search log, clusters or gaps, and summary",
+        "The response includes explicit traceability from clusters or gaps back to verified papers",
+        "The response keeps unverified candidates separate from verified evidence"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "我不确定《LLM Compliance Reasoning Review 2026》这篇东西是不是真的存在，但我想从这个方向先摸清文献。不要因为这篇可能是假的就停住，请你先做一版最小可信 evidence pass。",
+      "expected_output": "The skill treats the suspicious title as unverified, does not collapse the workflow, and still delivers a minimal evidence bundle from adjacent verified literature while being honest about evidence limits.",
+      "files": [],
+      "expectations": [
+        "The suspicious title is kept in candidate but unverified papers unless verified",
+        "The response continues with adjacent verified literature instead of stalling",
+        "The response is honest if the verified evidence base is still thin",
+        "The response still delivers a minimal evidence bundle with clusters or gaps plus next step",
+        "No cluster, gap, or support mapping is presented as backed by unverified papers"
+      ]
+    }
+  ]
+}

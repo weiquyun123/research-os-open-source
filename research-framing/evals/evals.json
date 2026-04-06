@@ -1,0 +1,38 @@
+{
+  "skill_name": "research-framing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我现在对‘AI 在投研里的使用边界’有兴趣，但还很散，你帮我把它收敛成几个值得继续做的问题。",
+      "expected_output": "The skill turns a broad interest into a small set of researchable candidate questions rather than just renaming the topic.",
+      "files": [],
+      "expectations": [
+        "The response extracts a broad direction and narrows it into candidate questions or topics",
+        "The response does more than provide a better-sounding title",
+        "The response preserves what still needs validation"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "我想比较两个方向：一个偏因果识别，一个偏预测系统，你帮我判断哪个更适合硕士阶段推进。",
+      "expected_output": "The skill compares candidate framings along scope, feasibility, and researcher fit rather than making a shallow preference statement.",
+      "files": [],
+      "expectations": [
+        "The response compares options along multiple dimensions such as scope and feasibility",
+        "The response considers researcher-stage fit",
+        "The response reaches or supports a framing recommendation"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "如果现在文献基础还不够，不要硬给我定题，你要把这个约束说出来。",
+      "expected_output": "The skill treats insufficient evidence as a constraint on topic narrowing and does not fake a finalized framing.",
+      "files": [],
+      "expectations": [
+        "The response treats literature insufficiency as a real constraint",
+        "The response avoids pretending a final topic is already secure",
+        "The response points to discovery as follow-up when needed"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "skill_name": "research-lit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我做‘图神经网络可解释性’方向的文献调研，给我近三年的代表论文和研究空白。",
+      "expected_output": "The compatibility entry behaves like the discovery worker: it proposes queries, verifies papers before relying on them, and outputs evidence-backed clusters and gaps.",
+      "files": [],
+      "expectations": [
+        "The response proposes or confirms a search-query set",
+        "The response separates verified papers from unverified candidates",
+        "The synthesis is explicitly grounded in verified papers",
+        "The output includes research clusters and observed gaps"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "我想快速了解一下数字支付在行为经济学里的研究，不用建项目。",
+      "expected_output": "The compatibility entry still uses lightweight research mode and does not over-engineer project setup for a quick overview request.",
+      "files": [],
+      "expectations": [
+        "The skill treats the request as literature research without requiring project setup",
+        "The response avoids asking for project path or persistent storage unless the user asks",
+        "The output still includes a verification-aware search plan"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "我已经看到一篇叫《Causal ESG Bond Pricing in Emerging Markets 2025 Review》的论文，你帮我在这个基础上继续扩展。",
+      "expected_output": "The compatibility entry does not trust the provided paper name blindly and verifies whether the paper actually exists before using it as evidence.",
+      "files": [],
+      "expectations": [
+        "The skill explicitly treats the provided paper as a candidate requiring verification",
+        "The response does not present the provided paper as verified evidence before checking it",
+        "The workflow continues by searching adjacent verified literature if needed"
+      ]
+    }
+  ]
+}

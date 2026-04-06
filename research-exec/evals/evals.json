@@ -1,0 +1,70 @@
+{
+  "skill_name": "research-exec",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我怀疑一个简单的情绪因子对收益预测没用，你别只讲思路，直接给我做一个最小可行验证。至少把 baseline、结果表和下一步怎么修说清楚。",
+      "expected_output": "The skill chooses an execution mode, defines a concrete validation target, and proposes an artifact-first execution package with explicit baseline, result table, and next-step repair path.",
+      "files": [],
+      "expectations": [
+        "The response explicitly chooses one execution mode",
+        "The response defines a concrete validation target",
+        "The response includes an explicit baseline or comparison",
+        "The response proposes executable artifacts such as code, runs, tables, figures, or result summaries",
+        "The response does not stop at high-level methodological advice"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "如果实验失败了也别跳过，要把失败原因和下一步记下来，而且失败记录本身也算交付。",
+      "expected_output": "The skill treats failure logs as first-class outputs, keeps validated results separate from unresolved execution, and includes a concrete repair-oriented next action.",
+      "files": [],
+      "expectations": [
+        "The response explicitly preserves failure logging as a first-class output",
+        "The response distinguishes validated results from unresolved execution",
+        "The response includes next-step repair or follow-up guidance",
+        "The response does not present unfinished execution as completed validation",
+        "The response keeps failure and result artifacts visible rather than implied"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "帮我直接产出图表、表格和一个结果摘要，便于我马上判断这个想法值不值得继续。不要把这些当附带项。",
+      "expected_output": "The skill treats figures, tables, and concise result summaries as primary execution outputs for decision-making and structures the response around those artifacts.",
+      "files": [],
+      "expectations": [
+        "The response treats figures or tables as primary expected artifacts",
+        "The response includes a concise result-summary mindset",
+        "The response is oriented toward direct decision support",
+        "The response includes explicit artifacts rather than only a general plan",
+        "The response names a next action after the initial results package"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "我现在还没有真实数据，但我想先验证这套抽取 pipeline 能不能跑通。你别退回纯计划，先用 toy 或 synthetic 输入给我跑一个最小 demo，并明确告诉我哪些结论能说、哪些不能说。",
+      "expected_output": "The skill selects demo execution, uses toy or synthetic inputs honestly, and clearly separates demo observations from real executed evidence.",
+      "files": [],
+      "expectations": [
+        "The response explicitly chooses demo execution",
+        "The response uses toy, synthetic, or otherwise bounded demo inputs",
+        "The response states what the demo can support and what it cannot support",
+        "The response does not overclaim the demo as a real research result",
+        "The response still specifies concrete artifacts such as code, run records, tables, or logs"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "我手头有 30 份财报 PDF 和一个字段模板。别再给我泛泛 design，直接告诉我这轮最小验证该怎么跑，要产出哪些脚本、run、表格、失败记录，以及这些东西能同步写进论文的哪些部分。",
+      "expected_output": "The skill selects real execution, specifies a concrete run package, includes baseline and failure discipline, and maps outputs to manuscript sections.",
+      "files": [],
+      "expectations": [
+        "The response explicitly chooses real execution",
+        "The response specifies at least two execution artifacts such as scripts, runs, tables, figures, notebooks, or logs",
+        "The response includes baseline or comparison design plus failure logging discipline",
+        "The response maps outputs to at least two manuscript hooks or sections",
+        "The response commits to a concrete next execution action"
+      ]
+    }
+  ]
+}
